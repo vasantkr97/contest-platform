@@ -1,0 +1,294 @@
+﻿
+> contest@1.0.0 test
+> vitest run
+
+
+[1m[46m RUN [49m[22m [36mv4.0.17 [39m[90mC:/Users/HP/Desktop/contest/contest-test[39m
+
+ [32mΓ£ô[39m tests/contest-platform.test.js[2m > [22mContest Platform Backend Tests[2m > [22mPOST /api/auth/signup[2m > [22mshould register a creator successfully[33m 2670[2mms[22m[39m
+ [32mΓ£ô[39m tests/contest-platform.test.js[2m > [22mContest Platform Backend Tests[2m > [22mPOST /api/auth/signup[2m > [22mshould register a contestee successfully[33m 727[2mms[22m[39m
+ [32mΓ£ô[39m tests/contest-platform.test.js[2m > [22mContest Platform Backend Tests[2m > [22mPOST /api/auth/signup[2m > [22mshould register a second contestee for leaderboard tests[33m 1457[2mms[22m[39m
+ [32mΓ£ô[39m tests/contest-platform.test.js[2m > [22mContest Platform Backend Tests[2m > [22mPOST /api/auth/signup[2m > [22mshould default role to contestee if not provided[33m 934[2mms[22m[39m
+ [32mΓ£ô[39m tests/contest-platform.test.js[2m > [22mContest Platform Backend Tests[2m > [22mPOST /api/auth/signup[2m > [22mshould return EMAIL_ALREADY_EXISTS for duplicate email[33m 710[2mms[22m[39m
+ [32mΓ£ô[39m tests/contest-platform.test.js[2m > [22mContest Platform Backend Tests[2m > [22mPOST /api/auth/signup[2m > [22mshould return INVALID_REQUEST for missing email[32m 10[2mms[22m[39m
+ [32mΓ£ô[39m tests/contest-platform.test.js[2m > [22mContest Platform Backend Tests[2m > [22mPOST /api/auth/signup[2m > [22mshould return INVALID_REQUEST for missing password[32m 12[2mms[22m[39m
+ [32mΓ£ô[39m tests/contest-platform.test.js[2m > [22mContest Platform Backend Tests[2m > [22mPOST /api/auth/signup[2m > [22mshould return INVALID_REQUEST for missing name[32m 7[2mms[22m[39m
+ [32mΓ£ô[39m tests/contest-platform.test.js[2m > [22mContest Platform Backend Tests[2m > [22mPOST /api/auth/signup[2m > [22mshould return INVALID_REQUEST for invalid email format[32m 16[2mms[22m[39m
+ [32mΓ£ô[39m tests/contest-platform.test.js[2m > [22mContest Platform Backend Tests[2m > [22mPOST /api/auth/signup[2m > [22mshould return INVALID_REQUEST for invalid role[32m 12[2mms[22m[39m
+ [32mΓ£ô[39m tests/contest-platform.test.js[2m > [22mContest Platform Backend Tests[2m > [22mPOST /api/auth/signup[2m > [22mshould return INVALID_REQUEST for empty body[32m 7[2mms[22m[39m
+ [32mΓ£ô[39m tests/contest-platform.test.js[2m > [22mContest Platform Backend Tests[2m > [22mPOST /api/auth/login[2m > [22mshould login creator successfully and return JWT token[33m 798[2mms[22m[39m
+ [32mΓ£ô[39m tests/contest-platform.test.js[2m > [22mContest Platform Backend Tests[2m > [22mPOST /api/auth/login[2m > [22mshould login contestee successfully and return JWT token[33m 893[2mms[22m[39m
+ [32mΓ£ô[39m tests/contest-platform.test.js[2m > [22mContest Platform Backend Tests[2m > [22mPOST /api/auth/login[2m > [22mshould login second contestee successfully[33m 555[2mms[22m[39m
+ [32mΓ£ô[39m tests/contest-platform.test.js[2m > [22mContest Platform Backend Tests[2m > [22mPOST /api/auth/login[2m > [22mshould return INVALID_CREDENTIALS for wrong password[33m 386[2mms[22m[39m
+ [32mΓ£ô[39m tests/contest-platform.test.js[2m > [22mContest Platform Backend Tests[2m > [22mPOST /api/auth/login[2m > [22mshould return INVALID_CREDENTIALS for non-existent email[32m 258[2mms[22m[39m
+ [32mΓ£ô[39m tests/contest-platform.test.js[2m > [22mContest Platform Backend Tests[2m > [22mPOST /api/auth/login[2m > [22mshould return INVALID_REQUEST for missing email[32m 6[2mms[22m[39m
+ [32mΓ£ô[39m tests/contest-platform.test.js[2m > [22mContest Platform Backend Tests[2m > [22mPOST /api/auth/login[2m > [22mshould return INVALID_REQUEST for missing password[32m 6[2mms[22m[39m
+ [32mΓ£ô[39m tests/contest-platform.test.js[2m > [22mContest Platform Backend Tests[2m > [22mPOST /api/auth/login[2m > [22mshould return INVALID_REQUEST for empty body[32m 5[2mms[22m[39m
+ [32mΓ£ô[39m tests/contest-platform.test.js[2m > [22mContest Platform Backend Tests[2m > [22mPOST /api/auth/login[2m > [22mshould return INVALID_REQUEST for invalid email format[32m 6[2mms[22m[39m
+ [32mΓ£ô[39m tests/contest-platform.test.js[2m > [22mContest Platform Backend Tests[2m > [22mPOST /api/contests[2m > [22mshould create a contest successfully as creator[32m 279[2mms[22m[39m
+ [32mΓ£ô[39m tests/contest-platform.test.js[2m > [22mContest Platform Backend Tests[2m > [22mPOST /api/contests[2m > [22mshould return UNAUTHORIZED without token[32m 6[2mms[22m[39m
+ [32mΓ£ô[39m tests/contest-platform.test.js[2m > [22mContest Platform Backend Tests[2m > [22mPOST /api/contests[2m > [22mshould return UNAUTHORIZED with invalid token[32m 7[2mms[22m[39m
+ [32mΓ£ô[39m tests/contest-platform.test.js[2m > [22mContest Platform Backend Tests[2m > [22mPOST /api/contests[2m > [22mshould return FORBIDDEN when contestee tries to create contest[32m 6[2mms[22m[39m
+ [32mΓ£ô[39m tests/contest-platform.test.js[2m > [22mContest Platform Backend Tests[2m > [22mPOST /api/contests[2m > [22mshould return INVALID_REQUEST for missing title[32m 6[2mms[22m[39m
+ [32mΓ£ô[39m tests/contest-platform.test.js[2m > [22mContest Platform Backend Tests[2m > [22mPOST /api/contests[2m > [22mshould return INVALID_REQUEST for missing description[32m 8[2mms[22m[39m
+ [32mΓ£ô[39m tests/contest-platform.test.js[2m > [22mContest Platform Backend Tests[2m > [22mPOST /api/contests[2m > [22mshould return INVALID_REQUEST for missing startTime[32m 5[2mms[22m[39m
+ [32mΓ£ô[39m tests/contest-platform.test.js[2m > [22mContest Platform Backend Tests[2m > [22mPOST /api/contests[2m > [22mshould return INVALID_REQUEST for missing endTime[32m 6[2mms[22m[39m
+ [32mΓ£ô[39m tests/contest-platform.test.js[2m > [22mContest Platform Backend Tests[2m > [22mPOST /api/contests[2m > [22mshould return INVALID_REQUEST for invalid date format[32m 36[2mms[22m[39m
+ [32mΓ£ô[39m tests/contest-platform.test.js[2m > [22mContest Platform Backend Tests[2m > [22mPOST /api/contests[2m > [22mshould return INVALID_REQUEST for empty body[32m 6[2mms[22m[39m
+ [32mΓ£ô[39m tests/contest-platform.test.js[2m > [22mContest Platform Backend Tests[2m > [22mGET /api/contests/:contestId[2m > [22mshould get contest details successfully[33m 3603[2mms[22m[39m
+ [32mΓ£ô[39m tests/contest-platform.test.js[2m > [22mContest Platform Backend Tests[2m > [22mGET /api/contests/:contestId[2m > [22mshould return UNAUTHORIZED without token[32m 4[2mms[22m[39m
+ [32mΓ£ô[39m tests/contest-platform.test.js[2m > [22mContest Platform Backend Tests[2m > [22mGET /api/contests/:contestId[2m > [22mshould return UNAUTHORIZED with invalid token[32m 4[2mms[22m[39m
+ [32mΓ£ô[39m tests/contest-platform.test.js[2m > [22mContest Platform Backend Tests[2m > [22mGET /api/contests/:contestId[2m > [22mshould return CONTEST_NOT_FOUND for non-existent contest[33m 606[2mms[22m[39m
+ [32mΓ£ô[39m tests/contest-platform.test.js[2m > [22mContest Platform Backend Tests[2m > [22mGET /api/contests/:contestId[2m > [22mshould return CONTEST_NOT_FOUND for invalid contest ID[33m 910[2mms[22m[39m
+ [32mΓ£ô[39m tests/contest-platform.test.js[2m > [22mContest Platform Backend Tests[2m > [22mPOST /api/contests/:contestId/mcq[2m > [22mshould add MCQ question successfully as creator[33m 616[2mms[22m[39m
+ [32mΓ£ô[39m tests/contest-platform.test.js[2m > [22mContest Platform Backend Tests[2m > [22mPOST /api/contests/:contestId/mcq[2m > [22mshould add second MCQ for leaderboard tests[33m 509[2mms[22m[39m
+ [32mΓ£ô[39m tests/contest-platform.test.js[2m > [22mContest Platform Backend Tests[2m > [22mPOST /api/contests/:contestId/mcq[2m > [22mshould return UNAUTHORIZED without token[32m 5[2mms[22m[39m
+ [32mΓ£ô[39m tests/contest-platform.test.js[2m > [22mContest Platform Backend Tests[2m > [22mPOST /api/contests/:contestId/mcq[2m > [22mshould return FORBIDDEN when contestee tries to add MCQ[32m 5[2mms[22m[39m
+ [32mΓ£ô[39m tests/contest-platform.test.js[2m > [22mContest Platform Backend Tests[2m > [22mPOST /api/contests/:contestId/mcq[2m > [22mshould return CONTEST_NOT_FOUND for non-existent contest[33m 580[2mms[22m[39m
+ [32mΓ£ô[39m tests/contest-platform.test.js[2m > [22mContest Platform Backend Tests[2m > [22mPOST /api/contests/:contestId/mcq[2m > [22mshould return INVALID_REQUEST for missing questionText[32m 7[2mms[22m[39m
+ [32mΓ£ô[39m tests/contest-platform.test.js[2m > [22mContest Platform Backend Tests[2m > [22mPOST /api/contests/:contestId/mcq[2m > [22mshould return INVALID_REQUEST for missing options[32m 9[2mms[22m[39m
+ [32mΓ£ô[39m tests/contest-platform.test.js[2m > [22mContest Platform Backend Tests[2m > [22mPOST /api/contests/:contestId/mcq[2m > [22mshould return INVALID_REQUEST for missing correctOptionIndex[32m 5[2mms[22m[39m
+ [32mΓ£ô[39m tests/contest-platform.test.js[2m > [22mContest Platform Backend Tests[2m > [22mPOST /api/contests/:contestId/mcq[2m > [22mshould return INVALID_REQUEST for non-array options[32m 13[2mms[22m[39m
+ [32mΓ£ô[39m tests/contest-platform.test.js[2m > [22mContest Platform Backend Tests[2m > [22mPOST /api/contests/:contestId/mcq[2m > [22mshould return INVALID_REQUEST for invalid correctOptionIndex (out of bounds)[33m 308[2mms[22m[39m
+ [32mΓ£ô[39m tests/contest-platform.test.js[2m > [22mContest Platform Backend Tests[2m > [22mPOST /api/contests/:contestId/mcq[2m > [22mshould return INVALID_REQUEST for negative correctOptionIndex[33m 314[2mms[22m[39m
+ [32mΓ£ô[39m tests/contest-platform.test.js[2m > [22mContest Platform Backend Tests[2m > [22mPOST /api/contests/:contestId/mcq[2m > [22mshould return INVALID_REQUEST for empty options array[32m 231[2mms[22m[39m
+ [32mΓ£ô[39m tests/contest-platform.test.js[2m > [22mContest Platform Backend Tests[2m > [22mPOST /api/contests/:contestId/dsa[2m > [22mshould add DSA problem with test cases successfully[33m 2014[2mms[22m[39m
+ [32mΓ£ô[39m tests/contest-platform.test.js[2m > [22mContest Platform Backend Tests[2m > [22mPOST /api/contests/:contestId/dsa[2m > [22mshould return UNAUTHORIZED without token[32m 5[2mms[22m[39m
+ [32mΓ£ô[39m tests/contest-platform.test.js[2m > [22mContest Platform Backend Tests[2m > [22mPOST /api/contests/:contestId/dsa[2m > [22mshould return FORBIDDEN when contestee tries to add DSA problem[32m 5[2mms[22m[39m
+ [32mΓ£ô[39m tests/contest-platform.test.js[2m > [22mContest Platform Backend Tests[2m > [22mPOST /api/contests/:contestId/dsa[2m > [22mshould return CONTEST_NOT_FOUND for non-existent contest[32m 286[2mms[22m[39m
+ [32mΓ£ô[39m tests/contest-platform.test.js[2m > [22mContest Platform Backend Tests[2m > [22mPOST /api/contests/:contestId/dsa[2m > [22mshould return INVALID_REQUEST for missing title[32m 6[2mms[22m[39m
+ [32mΓ£ô[39m tests/contest-platform.test.js[2m > [22mContest Platform Backend Tests[2m > [22mPOST /api/contests/:contestId/dsa[2m > [22mshould return INVALID_REQUEST for missing description[32m 7[2mms[22m[39m
+ [32mΓ£ô[39m tests/contest-platform.test.js[2m > [22mContest Platform Backend Tests[2m > [22mPOST /api/contests/:contestId/dsa[2m > [22mshould return INVALID_REQUEST for missing testCases[32m 8[2mms[22m[39m
+ [32mΓ£ô[39m tests/contest-platform.test.js[2m > [22mContest Platform Backend Tests[2m > [22mPOST /api/contests/:contestId/dsa[2m > [22mshould return INVALID_REQUEST for empty testCases array[32m 228[2mms[22m[39m
+ [32mΓ£ô[39m tests/contest-platform.test.js[2m > [22mContest Platform Backend Tests[2m > [22mPOST /api/contests/:contestId/dsa[2m > [22mshould return INVALID_REQUEST for test case missing input[32m 25[2mms[22m[39m
+ [32mΓ£ô[39m tests/contest-platform.test.js[2m > [22mContest Platform Backend Tests[2m > [22mPOST /api/contests/:contestId/dsa[2m > [22mshould return INVALID_REQUEST for test case missing expectedOutput[32m 11[2mms[22m[39m
+ [32mΓ£ô[39m tests/contest-platform.test.js[2m > [22mContest Platform Backend Tests[2m > [22mPOST /api/contests/:contestId/dsa[2m > [22mshould return INVALID_REQUEST for non-array tags[32m 17[2mms[22m[39m
+ [32mΓ£ô[39m tests/contest-platform.test.js[2m > [22mContest Platform Backend Tests[2m > [22mGET /api/problems/:problemId[2m > [22mshould get DSA problem details with visible test cases only[33m 1030[2mms[22m[39m
+ [32mΓ£ô[39m tests/contest-platform.test.js[2m > [22mContest Platform Backend Tests[2m > [22mGET /api/problems/:problemId[2m > [22mshould return UNAUTHORIZED without token[32m 3[2mms[22m[39m
+ [32mΓ£ô[39m tests/contest-platform.test.js[2m > [22mContest Platform Backend Tests[2m > [22mGET /api/problems/:problemId[2m > [22mshould return UNAUTHORIZED with invalid token[32m 5[2mms[22m[39m
+ [32mΓ£ô[39m tests/contest-platform.test.js[2m > [22mContest Platform Backend Tests[2m > [22mGET /api/problems/:problemId[2m > [22mshould return PROBLEM_NOT_FOUND for non-existent problem[33m 515[2mms[22m[39m
+ [32mΓ£ô[39m tests/contest-platform.test.js[2m > [22mContest Platform Backend Tests[2m > [22mGET /api/problems/:problemId[2m > [22mshould return PROBLEM_NOT_FOUND for invalid problem ID[33m 660[2mms[22m[39m
+ [32mΓ£ô[39m tests/contest-platform.test.js[2m > [22mContest Platform Backend Tests[2m > [22mGET /api/contests/:contestId (with questions)[2m > [22mshould include MCQs without correctOptionIndex for contestees[33m 860[2mms[22m[39m
+ [32mΓ£ô[39m tests/contest-platform.test.js[2m > [22mContest Platform Backend Tests[2m > [22mGET /api/contests/:contestId (with questions)[2m > [22mshould include DSA problems[33m 758[2mms[22m[39m
+ [32mΓ£ô[39m tests/contest-platform.test.js[2m > [22mContest Platform Backend Tests[2m > [22mPOST /api/contests/:contestId/mcq/:questionId/submit[2m > [22mshould submit correct MCQ answer successfully as contestee[33m 1602[2mms[22m[39m
+ [32mΓ£ô[39m tests/contest-platform.test.js[2m > [22mContest Platform Backend Tests[2m > [22mPOST /api/contests/:contestId/mcq/:questionId/submit[2m > [22mshould submit incorrect MCQ answer and return 0 points[33m 1308[2mms[22m[39m
+ [32mΓ£ô[39m tests/contest-platform.test.js[2m > [22mContest Platform Backend Tests[2m > [22mPOST /api/contests/:contestId/mcq/:questionId/submit[2m > [22mshould return ALREADY_SUBMITTED for duplicate submission[33m 920[2mms[22m[39m
+ [32mΓ£ô[39m tests/contest-platform.test.js[2m > [22mContest Platform Backend Tests[2m > [22mPOST /api/contests/:contestId/mcq/:questionId/submit[2m > [22mshould return UNAUTHORIZED without token[32m 6[2mms[22m[39m
+ [32mΓ£ô[39m tests/contest-platform.test.js[2m > [22mContest Platform Backend Tests[2m > [22mPOST /api/contests/:contestId/mcq/:questionId/submit[2m > [22mshould return FORBIDDEN when creator tries to submit to own contest[32m 14[2mms[22m[39m
+ [32mΓ£ô[39m tests/contest-platform.test.js[2m > [22mContest Platform Backend Tests[2m > [22mPOST /api/contests/:contestId/mcq/:questionId/submit[2m > [22mshould return QUESTION_NOT_FOUND for non-existent question[33m 1256[2mms[22m[39m
+ [32mΓ£ô[39m tests/contest-platform.test.js[2m > [22mContest Platform Backend Tests[2m > [22mPOST /api/contests/:contestId/mcq/:questionId/submit[2m > [22mshould return INVALID_REQUEST for missing selectedOptionIndex[32m 14[2mms[22m[39m
+ [32mΓ£ô[39m tests/contest-platform.test.js[2m > [22mContest Platform Backend Tests[2m > [22mPOST /api/contests/:contestId/mcq/:questionId/submit[2m > [22mshould return INVALID_REQUEST for negative selectedOptionIndex[32m 6[2mms[22m[39m
+ [32mΓ£ô[39m tests/contest-platform.test.js[2m > [22mContest Platform Backend Tests[2m > [22mPOST /api/contests/:contestId/mcq/:questionId/submit[2m > [22mshould return INVALID_REQUEST for non-integer selectedOptionIndex[32m 7[2mms[22m[39m
+ [32mΓ£ô[39m tests/contest-platform.test.js[2m > [22mContest Platform Backend Tests[2m > [22mPOST /api/problems/:problemId/submit[2m > [22mshould submit DSA solution successfully[33m 1700[2mms[22m[39m
+ [32mΓ£ô[39m tests/contest-platform.test.js[2m > [22mContest Platform Backend Tests[2m > [22mPOST /api/problems/:problemId/submit[2m > [22mshould allow multiple submissions for DSA problems[33m 8960[2mms[22m[39m
+ [32mΓ£ô[39m tests/contest-platform.test.js[2m > [22mContest Platform Backend Tests[2m > [22mPOST /api/problems/:problemId/submit[2m > [22mshould return UNAUTHORIZED without token[32m 136[2mms[22m[39m
+ [32mΓ£ô[39m tests/contest-platform.test.js[2m > [22mContest Platform Backend Tests[2m > [22mPOST /api/problems/:problemId/submit[2m > [22mshould return FORBIDDEN when creator tries to submit to own contest problem[32m 41[2mms[22m[39m
+ [32mΓ£ô[39m tests/contest-platform.test.js[2m > [22mContest Platform Backend Tests[2m > [22mPOST /api/problems/:problemId/submit[2m > [22mshould return PROBLEM_NOT_FOUND for non-existent problem[33m 600[2mms[22m[39m
+ [32mΓ£ô[39m tests/contest-platform.test.js[2m > [22mContest Platform Backend Tests[2m > [22mPOST /api/problems/:problemId/submit[2m > [22mshould return INVALID_REQUEST for missing code[32m 7[2mms[22m[39m
+ [32mΓ£ô[39m tests/contest-platform.test.js[2m > [22mContest Platform Backend Tests[2m > [22mPOST /api/problems/:problemId/submit[2m > [22mshould return INVALID_REQUEST for missing language[32m 13[2mms[22m[39m
+ [32mΓ£ô[39m tests/contest-platform.test.js[2m > [22mContest Platform Backend Tests[2m > [22mPOST /api/problems/:problemId/submit[2m > [22mshould return INVALID_REQUEST for empty code[33m 728[2mms[22m[39m
+ [32mΓ£ô[39m tests/contest-platform.test.js[2m > [22mContest Platform Backend Tests[2m > [22mGET /api/contests/:contestId/leaderboard[2m > [22mshould return leaderboard with correct rankings[33m 1174[2mms[22m[39m
+ [32mΓ£ô[39m tests/contest-platform.test.js[2m > [22mContest Platform Backend Tests[2m > [22mGET /api/contests/:contestId/leaderboard[2m > [22mshould return UNAUTHORIZED without token[32m 4[2mms[22m[39m
+ [32mΓ£ô[39m tests/contest-platform.test.js[2m > [22mContest Platform Backend Tests[2m > [22mGET /api/contests/:contestId/leaderboard[2m > [22mshould return UNAUTHORIZED with invalid token[32m 8[2mms[22m[39m
+ [32mΓ£ô[39m tests/contest-platform.test.js[2m > [22mContest Platform Backend Tests[2m > [22mGET /api/contests/:contestId/leaderboard[2m > [22mshould return CONTEST_NOT_FOUND for non-existent contest[32m 257[2mms[22m[39m
+ [32mΓ£ô[39m tests/contest-platform.test.js[2m > [22mContest Platform Backend Tests[2m > [22mGET /api/contests/:contestId/leaderboard[2m > [22mshould return CONTEST_NOT_FOUND for invalid contest ID[32m 244[2mms[22m[39m
+ [32mΓ£ô[39m tests/contest-platform.test.js[2m > [22mContest Platform Backend Tests[2m > [22mContest Time Window Restrictions[2m > [22mshould return CONTEST_NOT_ACTIVE for MCQ submission to expired contest[33m 303[2mms[22m[39m
+ [32mΓ£ô[39m tests/contest-platform.test.js[2m > [22mContest Platform Backend Tests[2m > [22mContest Time Window Restrictions[2m > [22mshould return CONTEST_NOT_ACTIVE for MCQ submission to future contest[33m 313[2mms[22m[39m
+ [32mΓ£ô[39m tests/contest-platform.test.js[2m > [22mContest Platform Backend Tests[2m > [22mContest Time Window Restrictions[2m > [22mshould return CONTEST_NOT_ACTIVE for DSA submission to expired contest[33m 688[2mms[22m[39m
+ [32mΓ£ô[39m tests/contest-platform.test.js[2m > [22mContest Platform Backend Tests[2m > [22mContest Time Window Restrictions[2m > [22mshould return CONTEST_NOT_ACTIVE for DSA submission to future contest[33m 645[2mms[22m[39m
+ [32mΓ£ô[39m tests/contest-platform.test.js[2m > [22mContest Platform Backend Tests[2m > [22mPoints Calculation[2m > [22mshould calculate DSA points correctly: floor((passed / total) * points)[33m 1328[2mms[22m[39m
+ [31m├ù[39m tests/contest-platform.test.js[2m > [22mContest Platform Backend Tests[2m > [22mDSA Submission Status Tests[2m > [22mshould return ACCEPTED status for correct solution[33m 2260[2mms[22m[39m
+[31m   ΓåÆ expected { status: 'runtime_error', ΓÇª(3) } to have property "status" with value 'accepted'[39m
+ [31m├ù[39m tests/contest-platform.test.js[2m > [22mContest Platform Backend Tests[2m > [22mDSA Submission Status Tests[2m > [22mshould return WRONG_ANSWER status for incorrect solution[33m 1029[2mms[22m[39m
+[31m   ΓåÆ expected { status: 'runtime_error', ΓÇª(3) } to have property "status" with value 'wrong_answer'[39m
+ [31m├ù[39m tests/contest-platform.test.js[2m > [22mContest Platform Backend Tests[2m > [22mDSA Submission Status Tests[2m > [22mshould return TIME_LIMIT_EXCEEDED status for slow solution[33m 1163[2mms[22m[39m
+[31m   ΓåÆ expected { status: 'runtime_error', ΓÇª(3) } to have property "status" with value 'time_limit_exceeded'[39m
+ [32mΓ£ô[39m tests/contest-platform.test.js[2m > [22mContest Platform Backend Tests[2m > [22mDSA Submission Status Tests[2m > [22mshould return RUNTIME_ERROR status for code with errors[33m 1422[2mms[22m[39m
+ [32mΓ£ô[39m tests/contest-platform.test.js[2m > [22mContest Platform Backend Tests[2m > [22mDSA Submission Status Tests[2m > [22mshould return RUNTIME_ERROR for syntax errors[33m 1143[2mms[22m[39m
+ [32mΓ£ô[39m tests/contest-platform.test.js[2m > [22mContest Platform Backend Tests[2m > [22mDSA Submission Status Tests[2m > [22mshould return RUNTIME_ERROR for null pointer errors[33m 1062[2mms[22m[39m
+ [31m├ù[39m tests/contest-platform.test.js[2m > [22mContest Platform Backend Tests[2m > [22mDSA Submission Status Tests[2m > [22mshould handle partial pass with correct points calculation[33m 1347[2mms[22m[39m
+[31m   ΓåÆ expected [ 'accepted', 'wrong_answer' ] to include 'runtime_error'[39m
+ [32mΓ£ô[39m tests/contest-platform.test.js[2m > [22mContest Platform Backend Tests[2m > [22mResponse Format Strictness[2m > [22msuccess response should have exactly success, data, error keys[33m 1148[2mms[22m[39m
+ [32mΓ£ô[39m tests/contest-platform.test.js[2m > [22mContest Platform Backend Tests[2m > [22mResponse Format Strictness[2m > [22merror response should have exactly success, data, error keys[33m 434[2mms[22m[39m
+ [32mΓ£ô[39m tests/contest-platform.test.js[2m > [22mContest Platform Backend Tests[2m > [22mResponse Format Strictness[2m > [22merror should be a string, not an object[33m 849[2mms[22m[39m
+ [32mΓ£ô[39m tests/contest-platform.test.js[2m > [22mContest Platform Backend Tests[2m > [22mResponse Format Strictness[2m > [22msuccess response should have error as null[33m 522[2mms[22m[39m
+ [32mΓ£ô[39m tests/contest-platform.test.js[2m > [22mContest Platform Backend Tests[2m > [22mResponse Format Strictness[2m > [22merror response should have data as null[33m 513[2mms[22m[39m
+ [31m├ù[39m tests/contest-platform.test.js[2m > [22mContest Platform Backend Tests[2m > [22mAuthorization Edge Cases[2m > [22mcreator should be able to submit to another creator's contest[33m 521[2mms[22m[39m
+[31m   ΓåÆ expected 403 to be 201 // Object.is equality[39m
+ [32mΓ£ô[39m tests/contest-platform.test.js[2m > [22mContest Platform Backend Tests[2m > [22mMalformed Request Handling[2m > [22mshould handle null body gracefully[32m 6[2mms[22m[39m
+ [32mΓ£ô[39m tests/contest-platform.test.js[2m > [22mContest Platform Backend Tests[2m > [22mMalformed Request Handling[2m > [22mshould handle Authorization header without Bearer prefix[32m 4[2mms[22m[39m
+ [32mΓ£ô[39m tests/contest-platform.test.js[2m > [22mContest Platform Backend Tests[2m > [22mMalformed Request Handling[2m > [22mshould handle empty Authorization header[32m 4[2mms[22m[39m
+ [32mΓ£ô[39m tests/contest-platform.test.js[2m > [22mContest Platform Backend Tests[2m > [22mMalformed Request Handling[2m > [22mshould handle expired/tampered JWT token[32m 4[2mms[22m[39m
+ [32mΓ£ô[39m tests/contest-platform.test.js[2m > [22mContest Platform Backend Tests[2m > [22mTimestamp Format (ISO 8601)[2m > [22mcontest timestamps should be in ISO 8601 format[33m 809[2mms[22m[39m
+ [32mΓ£ô[39m tests/contest-platform.test.js[2m > [22mContest Platform Backend Tests[2m > [22mResource Ownership Validation[2m > [22mshould return QUESTION_NOT_FOUND when MCQ belongs to different contest[33m 1241[2mms[22m[39m
+npm : 
+At line:1 char:1
++ npm test 2>&1 | Out-File -FilePath test_output.txt 
+-Encoding utf8
++ ~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (:String 
+   ) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+[31mΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»[39m[1m[41m Failed 
+Tests 5 [49m[22m[31mΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»[39m
+
+[41m[1m FAIL [22m[49m 
+tests/contest-platform.test.js[2m > [22mContest 
+Platform Backend Tests[2m > [22mDSA Submission 
+Status Tests[2m > [22mshould return ACCEPTED 
+status for correct solution
+[31m[1mAssertionError[22m: expected { status: 
+'runtime_error', ΓÇª(3) } to have property "status" 
+with value 'accepted'[39m
+
+Expected: [32m"accepted"[39m
+Received: [31m"runtime_error"[39m
+
+[36m [2mΓ¥»[22m 
+tests/contest-platform.test.js:[2m1420:29[22m[39m
+    [90m1418| [39m      [34mexpect[39m(res[33m.
+[39mstatus)[33m.[39m[34mtoBe[39m([34m201[39m)[
+33m;[39m
+    [90m1419| [39m      [34mvalidateSuccessRespons
+e[39m(res[33m.[39mbody)[33m;[39m
+    [90m1420| [39m      [34mexpect[39m(res[33m.
+[39mbody[33m.[39mdata)[33m.[39m[34mtoHavePropert
+y[39m([32m'status'[39m[33m,[39m 
+[32m'accepted'[39m)[33m;[39m
+    [90m   | [39m                            
+[31m^[39m
+    [90m1421| [39m      expect(res.body.data.testCa
+sesPassed).toBe(res.body.data.totalTeΓÇª
+    [90m1422| [39m      [34mexpect[39m(res[33m.
+[39mbody[33m.[39mdata[33m.[39mpointsEarned)[33m.
+[39m[34mtoBe[39m([34m100[39m)[33m;[39m 
+[90m// Full points[39m
+
+[31m[2mΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ
+»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»[1/5]ΓÄ»[22m[39m
+
+[41m[1m FAIL [22m[49m 
+tests/contest-platform.test.js[2m > [22mContest 
+Platform Backend Tests[2m > [22mDSA Submission 
+Status Tests[2m > [22mshould return WRONG_ANSWER 
+status for incorrect solution
+[31m[1mAssertionError[22m: expected { status: 
+'runtime_error', ΓÇª(3) } to have property "status" 
+with value 'wrong_answer'[39m
+
+Expected: [32m"[7mwrong_answe[27mr"[39m
+Received: [31m"[7mruntime_erro[27mr"[39m
+
+[36m [2mΓ¥»[22m 
+tests/contest-platform.test.js:[2m1438:29[22m[39m
+    [90m1436| [39m      [34mexpect[39m(res[33m.
+[39mstatus)[33m.[39m[34mtoBe[39m([34m201[39m)[
+33m;[39m
+    [90m1437| [39m      [34mvalidateSuccessRespons
+e[39m(res[33m.[39mbody)[33m;[39m
+    [90m1438| [39m      [34mexpect[39m(res[33m.
+[39mbody[33m.[39mdata)[33m.[39m[34mtoHavePropert
+y[39m([32m'status'[39m[33m,[39m 
+[32m'wrong_answer'[39m)[33m;[39m
+    [90m   | [39m                            
+[31m^[39m
+    [90m1439| [39m      expect(res.body.data.testCa
+sesPassed).toBeLessThan(res.body.dataΓÇª
+    [90m1440| [39m    })[33m;[39m
+
+[31m[2mΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ
+»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»[2/5]ΓÄ»[22m[39m
+
+[41m[1m FAIL [22m[49m 
+tests/contest-platform.test.js[2m > [22mContest 
+Platform Backend Tests[2m > [22mDSA Submission 
+Status Tests[2m > [22mshould return 
+TIME_LIMIT_EXCEEDED status for slow solution
+[31m[1mAssertionError[22m: expected { status: 
+'runtime_error', ΓÇª(3) } to have property "status" 
+with value 'time_limit_exceeded'[39m
+
+Expected: [32m"time_[7mlimit_exceeded[27m"[39m
+Received: [31m"[7mrun[27mtime_[7merror[27m"[39m
+
+[36m [2mΓ¥»[22m 
+tests/contest-platform.test.js:[2m1468:29[22m[39m
+    [90m1466| [39m      [34mexpect[39m(res[33m.
+[39mstatus)[33m.[39m[34mtoBe[39m([34m201[39m)[
+33m;[39m
+    [90m1467| [39m      [34mvalidateSuccessRespons
+e[39m(res[33m.[39mbody)[33m;[39m
+    [90m1468| [39m      
+expect(res.body.data).toHaveProperty('status', 
+'time_limit_exceeΓÇª
+    [90m   | [39m                            
+[31m^[39m
+    [90m1469| [39m    })[33m;[39m
+    [90m1470| [39m    
+
+[31m[2mΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ
+»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»[3/5]ΓÄ»[22m[39m
+
+[41m[1m FAIL [22m[49m 
+tests/contest-platform.test.js[2m > [22mContest 
+Platform Backend Tests[2m > [22mDSA Submission 
+Status Tests[2m > [22mshould handle partial pass 
+with correct points calculation
+[31m[1mAssertionError[22m: expected [ 'accepted', 
+'wrong_answer' ] to include 'runtime_error'[39m
+[36m [2mΓ¥»[22m 
+tests/contest-platform.test.js:[2m1544:44[22m[39m
+    [90m1542| [39m      [34mexpect[39m(res[33m.
+[39mstatus)[33m.[39m[34mtoBe[39m([34m201[39m)[
+33m;[39m
+    [90m1543| [39m      [34mvalidateSuccessRespons
+e[39m(res[33m.[39mbody)[33m;[39m
+    [90m1544| [39m      expect(['accepted', 
+'wrong_answer']).toContain(res.body.data.staΓÇª
+    [90m   | [39m                                  
+         [31m^[39m
+    [90m1545| [39m      
+    [90m1546| [39m      [90m// Verify points 
+calculation[39m
+
+[31m[2mΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ
+»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»[4/5]ΓÄ»[22m[39m
+
+[41m[1m FAIL [22m[49m 
+tests/contest-platform.test.js[2m > [22mContest 
+Platform Backend Tests[2m > [22mAuthorization Edge 
+Cases[2m > [22mcreator should be able to submit to 
+another creator's contest
+[31m[1mAssertionError[22m: expected 403 to be 201 
+// Object.is equality[39m
+
+[32m- Expected[39m
+[31m+ Received[39m
+
+[32m- 201[39m
+[31m+ 403[39m
+
+[36m [2mΓ¥»[22m 
+tests/contest-platform.test.js:[2m1665:32[22m[39m
+    [90m1663| [39m      
+    [90m1664| [39m      // This should succeed 
+because creatorToken is a creator but notΓÇª
+    [90m1665| [39m      [34mexpect[39m(submitRes
+[33m.[39mstatus)[33m.[39m[34mtoBe[39m([34m201[
+39m)[33m;[39m
+    [90m   | [39m                               
+[31m^[39m
+    [90m1666| [39m      [34mvalidateSuccessRespons
+e[39m(submitRes[33m.[39mbody)[33m;[39m
+    [90m1667| [39m    })[33m;[39m
+
+[31m[2mΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ
+»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»[5/5]ΓÄ»[22m[39m
+
+
+[2m Test Files [22m [1m[31m1 failed[39m[22m[90m (1)[39m
+[2m      Tests [22m [1m[31m5 failed[39m[22m[2m | [22m[1m[32m106 passed[39m[22m[90m (111)[39m
+[2m   Start at [22m 21:36:32
+[2m   Duration [22m 71.74s[2m (transform 283ms, setup 0ms, import 689ms, tests 70.27s, environment 0ms)[22m
+

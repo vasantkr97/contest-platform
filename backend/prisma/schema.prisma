@@ -1,0 +1,140 @@
+// This is your Prisma schema file,
+// learn more about it in the docs: https://pris.ly/d/prisma-schema
+
+// Looking for ways to speed up your queries, or scale easily with your serverless or edge functions?
+// Try Prisma Accelerate: https://pris.ly/cli/accelerate-init
+
+generator client {
+  provider = "prisma-client"
+  output   = "../generated/prisma"
+}
+
+datasource db {
+  provider = "postgresql"
+}
+
+model User  {
+  id              Int             @id      @default(autoincrement())
+  name            String          
+  email           String
+  password        String
+  role            Role
+  created_at      DateTime        @default(now())
+
+  contests        Contests[]
+  mcq_submissions  mcq_submission[] //user  has array of submissions(different questions)
+  dsa_submissions  dsa_submission[] //user has array of dsa submission (different question)
+}
+
+model Contests {
+  id               String            @id  @default(uuid())
+  title            String
+  description      String
+
+  creator_id       Int
+  user             User                @relation(fields:[creator_id], references: [id], onDelete: Cascade)
+
+  start_time       DateTime
+  end_time         DateTime
+  created_at       DateTime           @default(now())
+
+  mcq_questions    mcq_question[]
+
+  dsa_problems     dsa_problem[]
+
+}
+
+
+model mcq_question {
+  id                    String          @id       @default(uuid())
+  
+  contest_id            String
+  contests              Contests        @relation(fields:[contest_id], references: [id], onDelete: Cascade)
+
+  question_text         String
+  options               Json?
+  correct_option_index  Int
+  points                Int             @default(1)
+
+  mcq_submissions       mcq_submission[] //question has array of submissions (different User)
+
+  created_at            DateTime        @default(now())
+}
+
+model dsa_problem {
+  id                   String     @id    @default(uuid())
+  
+  contest_id           String
+  contests             Contests        @relation(fields: [contest_id], references: [id], onDelete: Cascade)
+
+  title                String
+  description          String
+  tags                 Json
+  points               Int             @default(100)
+  time_limit           Int             @default(2000)
+  memory_limit         Int             @default(256)
+  created_at           DateTime        @default(now())
+
+  dsa_submissions      dsa_submission[]
+  test_cases           test_cases[]
+}
+
+
+model test_cases {
+  id                  String      @id     @default(uuid())
+
+  problem_id          String
+  dsa_problem         dsa_problem @relation(fields: [problem_id], references: [id])
+
+  input               String
+  expected_output     String
+  is_hidden           Boolean         @default(false)
+  created_at          DateTime        @default(now())
+}
+
+
+model mcq_submission {
+  id                        String      @id      @default(uuid())
+  
+  user_id                   Int
+  user                      User           @relation(fields:[user_id], references: [id]) // Each submission belongs to one user
+
+  question_id               String
+  mcq_question              mcq_question    @relation(fields: [question_id], references: [id]) // Each submission belongs to one question
+
+  selected_option_index     Int
+
+  is_correct                Boolean
+  points_earned             Int         @default(0)
+  submitted_at              DateTime
+
+  @@unique([user_id, question_id])
+}
+
+
+model dsa_submission {
+  id                    String        @id    @default(uuid())
+  
+  user_id               Int
+  user                  User          @relation(fields: [user_id], references: [id])
+
+  problem_id            String
+  dsa_problem         dsa_problem  @relation(fields: [problem_id], references: [id])
+
+  code                  String
+  language              String
+  status                String
+  points_earned         Int           @default(0)
+  test_cases_passed     Int           @default(0)
+  total_test_cases      Int           @default(0)
+  execution_time        Int
+  submitted_at          DateTime
+
+  @@index([user_id, problem_id])
+}
+
+
+enum Role {
+  creator
+  contestee
+}
