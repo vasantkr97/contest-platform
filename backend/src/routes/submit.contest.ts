@@ -3,6 +3,7 @@ import { prisma } from "../db";
 import type { AuthRequest } from "../middleware";
 import { dsaSubmitSchema, mcqSubmitSchema } from "../zod";
 import { executeCode } from "../utils/executor";
+import { handleError } from "../utils/errors";
 
 
 export const mcqSubmit = async (req: Request, res: Response) => {
@@ -99,45 +100,7 @@ export const mcqSubmit = async (req: Request, res: Response) => {
             error: null
         })
     } catch (error: any) {
-        if (error.message === "INVALID_REQUEST") {
-            return res.status(400).json({
-                success: false,
-                data: null,
-                error: "INVALID_REQUEST"
-            })
-        }
-
-        if (error.message === "ALREADY_SUBMITTED") {
-            return res.status(400).json({
-                success: false,
-                data: null,
-                error: "ALREADY_SUBMITTED"
-            })
-        }
-
-        if (error.message === "QUESTION_NOT_FOUND") {
-            return res.status(404).json({
-                success: false,
-                data: null,
-                error: "QUESTION_NOT_FOUND"
-            })
-        }
-
-        if (error.message === "CONTEST_NOT_ACTIVE") {
-            return res.status(400).json({
-                success: false,
-                data: null,
-                error: "CONTEST_NOT_ACTIVE"
-            })
-        }
-
-        if (error.message === "FORBIDDEN") {
-            return res.status(403).json({
-                success: false,
-                data: null,
-                error: "FORBIDDEN"
-            })
-        }
+        return handleError(res, error);
     }
 
 }
@@ -247,34 +210,7 @@ export const dsaSubmit = async (req: Request, res: Response) => {
             error: null
         })
     } catch (error: any) {
-        if (error.message === "CONTEST_NOT_ACTIVE") {
-            return res.status(400).json({
-                success: false,
-                data: null,
-                error: "CONTEST_NOT_ACTIVE"
-            })
-        }
-        if (error.message === "PROBLEM_NOT_FOUND") {
-            return res.status(404).json({
-                success: false,
-                data: null,
-                error: "PROBLEM_NOT_FOUND"
-            })
-        }
-        if (error.message === "INVALID_REQUEST") {
-            return res.status(400).json({
-                success: false,
-                data: null,
-                error: "INVALID_REQUEST"
-            })
-        }
-        if (error.message === "FORBIDDEN") {
-            return res.status(403).json({
-                success: false,
-                data: null,
-                error: "FORBIDDEN"
-            })
-        }
+        return handleError(res, error);
     }
 }
 
@@ -393,18 +329,6 @@ export const leaderBoard = async (req: Request, res: Response) => {
         });
 
     } catch(error: any) {
-        if (error.message === "CONTEST_NOT_FOUND") {
-            return res.status(404).json({
-                success: false,
-                data: null,
-                error: "CONTEST_NOT_FOUND"
-            })
-        }
-        
-        return res.status(500).json({
-             success: false,
-             data: null,
-             error: "INTERNAL_SERVER_ERROR"
-        });
+        return handleError(res, error);
     }
 }

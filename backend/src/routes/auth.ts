@@ -4,6 +4,7 @@ import { prisma } from "../db";
 import bcrypt from "bcryptjs";
 import jwt from "jsonwebtoken"
 import "dotenv/config"
+import { handleError } from "../utils/errors";
 
 const JWT_SECRET = process.env.JWT_SECRET || "vasanth"
 
@@ -57,11 +58,7 @@ export const signup = async (req: Request, res: Response) => {
         })
 
     } catch (error) {
-        return res.status(400).json({
-            success: false,
-            data: null,
-            error: "INVALID_REQUEST"
-        })
+        return handleError(res, error)
     }
 }
 
@@ -106,12 +103,6 @@ export const login = async (req: Request, res: Response) => {
         });
 
     } catch (error: any) {
-        if (error.message === "INVALID_CREDENTIALS") {
-            return res.status(401).json({
-                success: false,
-                data: null,
-                error: "INVALID_CREDENTIALS"
-            })
-        }
+        return handleError(res, error)
     }
 }

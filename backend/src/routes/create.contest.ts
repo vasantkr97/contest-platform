@@ -1,6 +1,7 @@
 import type { Request, Response } from "express";
 import { createDsaContestSchema, createmcqContestSchema, mcqSubmitSchema } from "../zod";
 import { prisma } from "../db";
+import { handleError } from "../utils/errors";
 
 
 export const createmcqContest = async (req: Request, res: Response) => {
@@ -46,21 +47,7 @@ export const createmcqContest = async (req: Request, res: Response) => {
             error: null
         })
     } catch (error: any) {
-        if (error.message === "CONTEST_NOT_FOUND") {
-            return res.status(404).json({
-                success: false,
-                data: null,
-                error: "CONTEST_NOT_FOUND"
-            })
-        }
-
-        if (error.message === "INVALID_REQUEST") {
-            return res.status(400).json({
-                success: false,
-                data: null,
-                error: "INVALID_REQUEST"
-            })
-        }
+        return handleError(res, error)
     }
 }
 
@@ -124,20 +111,6 @@ export const createDsaContest = async (req: Request, res: Response) => {
         })
 
     } catch (error: any) {
-        if (error.message === "INVALID_REQUEST") {
-            return res.status(400).json({
-                success: false,
-                data: null,
-                error: "INVALID_REQUEST"
-            })
-        }
-
-        if (error.message === "CONTEST_NOT_FOUND") {
-            return res.status(404).json({
-                success: false,
-                data: null,
-                error: "CONTEST_NOT_FOUND"
-            })
-        }
+        return handleError(res, error)
     }
 }

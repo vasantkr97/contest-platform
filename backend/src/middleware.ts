@@ -1,11 +1,12 @@
 import type { Request, Response, NextFunction } from 'express'
 import jwt from "jsonwebtoken"
 import dotenv from "dotenv";
+import { handleError } from './utils/errors';
 
 dotenv.config()
 
 export interface AuthRequest extends Request {
-    user:  {
+    user: {
         userId: number;
         role: string;
     }
@@ -13,25 +14,18 @@ export interface AuthRequest extends Request {
 
 const JWT_SECRET = process.env.JWT_SECRET || "vasanth"
 
-export const authentication = async (req: Request, res: Response, next: NextFunction) =>{
+export const authentication = async (req: Request, res: Response, next: NextFunction) => {
     const header = req.headers.authorization
 
     if (!header || !header.startsWith("Bearer ")) {
-        return res.status(401).json({
-            success: false,
-            data: null,
-            error: "UNAUTHORIZED"
-        })
+        return handleError(res, new Error("UNAUTHORIZED"))
     }
 
     const token = header.split(" ")[1]
+    console.log("token:", token)
 
     if (!token) {
-        return res.status(401).json({
-            success: false,
-            data: null,
-            error: "UNAUTHORIZED"
-        })
+        return handleError(res, new Error("UNAUTHORIZED"))
     }
 
     try {
@@ -44,24 +38,16 @@ export const authentication = async (req: Request, res: Response, next: NextFunc
         (req as AuthRequest).user = decoded as { userId: number, role: string }
         next()
     } catch (error: any) {
-        return res.status(401).json({
-            success: false,
-            data: null,
-            error: "UNAUTHORIZED"
-        })
+        return handleError(res, error)
     }
 }
 
-export const authorize = (roles: string[]) => (req:Request, res: Response, next: NextFunction) => {
+export const authorize = (roles: string[]) => (req: Request, res: Response, next: NextFunction) => {
 
     const user = (req as AuthRequest).user
 
     if (!user || !roles.includes(user.role)) {
-        return res.status(403).json({
-            success: false,
-            data: null,
-            error: "FORBIDDEN"
-        })
+        return handleError(res, new Error("FORBIDDEN"))
     }
     next()
 }

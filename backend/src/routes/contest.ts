@@ -2,6 +2,7 @@ import type { Request, Response } from "express";
 import { createContestSchema } from "../zod";
 import { prisma } from "../db";
 import type { AuthRequest } from "../middleware";
+import { handleError } from "../utils/errors";
 
 export const createContest = async (req: Request, res: Response) => {
     const validate = createContestSchema.safeParse(req.body)
@@ -41,11 +42,7 @@ export const createContest = async (req: Request, res: Response) => {
             error: null
         })
     } catch (error) {
-        return res.status(400).json({
-            success: false,
-            data: null,
-            error: "INVALID_REQUEST"
-        })
+        return handleError(res, error)
     }
 }
 
@@ -105,13 +102,7 @@ export const getContestById = async (req: Request, res: Response) => {
         })
 
     } catch (error: any) {
-        if (error.message === "CONTEST_NOT_FOUND") {
-            return res.status(404).json({
-                success: false,
-                data: null,
-                error: "CONTEST_NOT_FOUND"
-            })
-        }
+        return handleError(res, error)
     }
 }
 
@@ -158,13 +149,7 @@ export const getDsaProblemById = async (req: Request, res: Response) => {
             error: null
         })
     } catch (error: any) {
-        if (error.message === "PROBLEM_NOT_FOUND") {
-            return res.status(404).json({
-                success: false,
-                data: null,
-                error: "PROBLEM_NOT_FOUND"
-            })
-        }
+        return handleError(res, error)
     }
 };
 
